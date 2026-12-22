@@ -1,0 +1,1 @@
+document.querySelectorAll('input[type=file]').forEach(x=>x.addEventListener('change',()=>{if(x.files.length)x.title=x.files[0].name;}));
