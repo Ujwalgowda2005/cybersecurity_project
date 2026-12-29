@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}History | KeyGuard{% endblock %}
+{% block content %}
+<section class="subhero compact"><span class="eyebrow">LOCAL ACTIVITY</span><h1>Analysis history</h1><p>Only anonymous result summaries are shown here. Passwords are never saved.</p></section>
+<div class="panel history-panel">
+{% if entries %}
+<table><thead><tr><th>Checked</th><th>Strength</th><th>Score</th></tr></thead><tbody>
+{% for entry in entries %}<tr><td>{{ entry.checked_at.strftime('%d %b %Y, %H:%M UTC') }}</td><td><span class="pill {{ entry.strength|lower }}">{{ entry.strength }}</span></td><td>{{ entry.score }}/100</td></tr>{% endfor %}
+</tbody></table>
+{% else %}<div class="empty-state"><div class="empty-symbol">↗</div><strong>No saved results yet</strong><p>Analyse a password and save its anonymous summary to see it here.</p></div>{% endif %}
+</div>
+{% endblock %}

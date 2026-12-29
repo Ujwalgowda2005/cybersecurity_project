@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}KeyGuard | Password Strength Checker{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script defer src="{{ url_for('static', filename='js/script.js') }}"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="{{ url_for('index') }}"><span class="brand-mark">K</span> KeyGuard</a>
+    <nav><a href="{{ url_for('index') }}">Checker</a><a href="{{ url_for('about') }}">About</a><a href="{{ url_for('history') }}">History</a><a href="{{ url_for('settings') }}">Safety</a></nav>
+  </header>
+  <main class="page">{% block content %}{% endblock %}</main>
+  <footer>KeyGuard · A student cybersecurity project · Your password stays in your browser</footer>
+</body>
+</html>

@@ -1,0 +1,1 @@
+These are illustrative interface preview images created for the project documentation. They are not captured from a live deployed application. Replace them with real screenshots after running the app if your instructor requires authentic runtime screenshots.\n

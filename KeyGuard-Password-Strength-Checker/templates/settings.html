@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Safety | KeyGuard{% endblock %}
+{% block content %}
+<section class="subhero compact"><span class="eyebrow">SAFETY NOTES</span><h1>Use the checker safely.</h1><p>A few important points before testing your password.</p></section>
+<div class="panel safety-panel"><ul class="safety-list">
+<li><strong>Do not enter a password you currently use.</strong> Use a sample or a new password idea for demonstrations.</li>
+<li>KeyGuard performs analysis in your browser. It does not submit the password to Flask.</li>
+<li>The history database stores only a score and strength label.</li>
+<li>This project uses a small educational common-password list and simple pattern rules. It is not a replacement for a dedicated password manager or security audit.</li>
+<li>Use a unique password for every account and enable multi-factor authentication where available.</li>
+</ul></div>
+{% endblock %}
